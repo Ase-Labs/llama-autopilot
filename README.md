@@ -11,7 +11,7 @@ Der gefundene Sweetspot wird je Modell, Hardware, llama.cpp-Build und Kontextgr�
 - **Schnellstart:** `.\start.ps1` oder `start.bat` ausführen. Die Weboberfläche läuft standardmäßig unter `http://127.0.0.1:8777`, der API-Port ist 8080; Optionen zeigt `python llama_autopilot.py --help`. Konfiguration, Profile und Logs liegen unter `%APPDATA%\llama-autopilot`.
 - **Tests:** `python tests/run_tests.py` (jeder Test in einem eigenen Prozess, mit simulierten `llama-server`-Programmen). Bekannte Einschränkung unter Windows: Vier Tests (`tuner_end_to_end`, zwei MTP-Tests, `auto_first_use`) schlagen fehl, weil beim Beenden der `.bat`-Testserver nur `cmd.exe` gestoppt wird und der simulierte Server weiterläuft.
 - **Lizenz:** MIT – siehe [`LICENSE`](LICENSE). Nutzung, Änderung und Weitergabe sind frei, auch kommerziell; der Urhebervermerk „Copyright (c) 2026 Ahmet Ase“ muss erhalten bleiben.
-- **Verwandtes Projekt:** [ACI Runtime Profiler](https://github.com/schopferahmet/aci-runtime-profiler) – Betriebs- und Beobachtungsschicht für `llama-server` mit REST-API, Healthwatch und Slot-Orchestrierung.
+- **Verwandtes Projekt:** [ACI Runtime Profiler](https://github.com/Ase-Labs/aci-runtime-profiler) – Betriebs- und Beobachtungsschicht für `llama-server` mit REST-API, Healthwatch und Slot-Orchestrierung.
 
 ---
 
