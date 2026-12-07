@@ -1,0 +1,40 @@
+# Python-Cache und Build-Artefakte
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtuelle Umgebungen
+.venv/
+venv/
+env/
+
+# Laufzeitdaten von Llama Autopilot
+# (regulär unter %APPDATA%\llama-autopilot bzw. ~/.config/llama-autopilot,
+#  hier nur als Schutz, falls sie versehentlich im Repo landen)
+logs/
+*.log
+config.json
+tuning_profiles.json
+
+# Lokale Datenbanken, Schlüssel, Modelle
+*.db
+*.sqlite
+*.sqlite3
+.env
+*.pem
+*.key
+*.gguf
+
+# Editor/OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
